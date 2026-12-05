@@ -1,0 +1,61 @@
+{
+ "model_type": "rule",
+ "meta": {
+  "round": 2,
+  "n_train": 203,
+  "features": [
+   "att_rate",
+   "absences",
+   "consec_absence",
+   "days_late",
+   "behavior_score",
+   "conduct_incidents",
+   "score_avg",
+   "failing_subjects"
+  ],
+  "high_threshold": 4,
+  "description": "unit-weight rule: sum of signed standardised factors; level = 1 + number of cut-points exceeded"
+ },
+ "mu": {
+  "att_rate": 91.10344827586206,
+  "absences": 1.8522167487684729,
+  "consec_absence": 0.6354679802955665,
+  "days_late": 0.06896551724137931,
+  "behavior_score": 103.43349753694581,
+  "conduct_incidents": 1.019704433497537,
+  "score_avg": 69.81793103448277,
+  "failing_subjects": 0.15270935960591134
+ },
+ "sd": {
+  "att_rate": 10.011035189621465,
+  "absences": 3.8169743414405466,
+  "consec_absence": 0.9495257590660442,
+  "days_late": 0.4914765275512086,
+  "behavior_score": 11.554081918205767,
+  "conduct_incidents": 0.9361939050289331,
+  "score_avg": 9.171779467195453,
+  "failing_subjects": 0.5264717118508213
+ },
+ "sign": {
+  "att_rate": -1,
+  "absences": 1,
+  "consec_absence": 1,
+  "days_late": 1,
+  "behavior_score": -1,
+  "conduct_incidents": 1,
+  "score_avg": -1,
+  "failing_subjects": 1
+ },
+ "cuts": [
+  -3.843046794276222,
+  -1.75998840709286,
+  1.343507378419336,
+  7.207591298901965
+ ],
+ "calibrator": {
+  "type": "platt",
+  "coef": 0.11848885778589714,
+  "intercept": -1.1516980573461832,
+  "fitted_on": "out-of-fold rule scores, 10 subject-isolated folds x 3 repeats"
+ }
+}
