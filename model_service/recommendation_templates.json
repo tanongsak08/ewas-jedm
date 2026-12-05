@@ -1,0 +1,82 @@
+{
+ "_comment": "Intervention templates: factor -> actionable recommendation. English (action) + Thai (action_th) for local deployment. Used by ai_proxy.php. action_light/action_light_th are used at levels 1-2 (see _intensity_rule).",
+ "att_rate": {
+  "category": "Attendance",
+  "category_th": "การมาเรียน",
+  "action": "Follow up on daily attendance, contact the guardian to identify causes of absence, and set an attendance agreement.",
+  "action_th": "ติดตามการมาเรียนรายวัน ติดต่อผู้ปกครองเพื่อหาสาเหตุการขาด และทำข้อตกลงการมาเรียนร่วมกัน",
+  "action_light": "Note the attendance pattern in the class register and check in briefly with the student. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "บันทึกรูปแบบการมาเรียนในสมุดเช็กชื่อ และพูดคุยสั้น ๆ กับนักเรียน นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "absences": {
+  "category": "Attendance",
+  "category_th": "การมาเรียน",
+  "action": "Review the absence pattern, meet the guardian, and enable an alert when absences exceed the threshold.",
+  "action_th": "ตรวจสอบรูปแบบการขาดเรียน นัดพบผู้ปกครอง และจัดระบบเตือนเมื่อขาดเกินเกณฑ์",
+  "action_light": "Keep a simple absence log for the student and review it at the next round. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "จดบันทึกการขาดเรียนของนักเรียนอย่างง่าย และทบทวนอีกครั้งในรอบถัดไป นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "consec_absence": {
+  "category": "Attendance",
+  "category_th": "การมาเรียน",
+  "action": "Make an urgent contact or home visit for consecutive absences, so that the reason is known early.",
+  "action_th": "ติดต่อด่วนหรือเยี่ยมบ้าน กรณีขาดต่อเนื่อง เพื่อทราบสาเหตุตั้งแต่เนิ่น ๆ",
+  "action_light": "When the student returns, ask the reason for the absence and note it; contact the guardian only if the absence recurs. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "เมื่อนักเรียนกลับมาเรียน สอบถามสาเหตุที่ขาดและบันทึกไว้ ติดต่อผู้ปกครองเฉพาะเมื่อขาดซ้ำ นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "days_late": {
+  "category": "Attendance",
+  "category_th": "การมาเรียน",
+  "action": "Follow up on late arrivals: review the morning routine with the student and guardian, and agree a punctuality goal for the next round.",
+  "action_th": "ติดตามการมาสาย พูดคุยกับนักเรียนและผู้ปกครองเรื่องกิจวัตรตอนเช้า และตกลงเป้าหมายการมาตรงเวลาในรอบถัดไป",
+  "action_light": "Remind the student about punctuality and note late arrivals until the next round. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "เตือนนักเรียนเรื่องการมาตรงเวลา และบันทึกการมาสายจนถึงรอบถัดไป นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "behavior_score": {
+  "category": "Behavior",
+  "category_th": "พฤติกรรม",
+  "action": "Meet the student individually, give positive guidance, and coordinate with the counsellor on a behaviour plan.",
+  "action_th": "พบนักเรียนเป็นรายบุคคล ให้คำปรึกษาเชิงบวก และประสานครูแนะแนวเพื่อวางแผนปรับพฤติกรรม",
+  "action_light": "Give positive feedback in class and observe behaviour until the next round. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "ให้คำชมเชิงบวกในชั้นเรียน และสังเกตพฤติกรรมจนถึงรอบถัดไป นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "conduct_incidents": {
+  "category": "Behavior",
+  "category_th": "พฤติกรรม",
+  "action": "Record and analyse conduct incidents, run positive-discipline activities, and follow up periodically.",
+  "action_th": "บันทึกและวิเคราะห์เหตุพฤติกรรม จัดกิจกรรมเสริมวินัยเชิงบวก และติดตามผลเป็นระยะ",
+  "action_light": "Record incidents as they happen and remind the student of class agreements. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "บันทึกเหตุพฤติกรรมเมื่อเกิดขึ้น และทบทวนข้อตกลงในชั้นเรียนกับนักเรียน นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "score_avg": {
+  "category": "Course",
+  "category_th": "การเรียน",
+  "action": "Provide targeted tutoring in weak subjects and assign level-appropriate work to build small wins.",
+  "action_th": "จัดสอนเสริม/ติวเฉพาะวิชาที่อ่อน และมอบหมายงานที่เหมาะกับระดับเพื่อสร้างความสำเร็จเล็ก ๆ",
+  "action_light": "Check understanding in class and offer extra practice in the weakest subject. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "ตรวจสอบความเข้าใจในชั้นเรียน และให้แบบฝึกเพิ่มในวิชาที่อ่อนที่สุด นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "failing_subjects": {
+  "category": "Course",
+  "category_th": "การเรียน",
+  "action": "Build a per-subject remediation plan, coordinate with subject teachers, and track progress before finals.",
+  "action_th": "ทำแผนซ่อมเสริมรายวิชา ประสานครูประจำวิชา และติดตามความก้าวหน้าก่อนสอบปลายภาค",
+  "action_light": "Tell the subject teacher and agree on make-up work before the end of term. This is a first step: if the concern continues, move to the standard action.",
+  "action_light_th": "แจ้งครูประจำวิชา และตกลงงานซ่อมเสริมก่อนปลายภาค นี่เป็นขั้นแรก หากยังมีข้อกังวล ให้ยกระดับเป็นมาตรการปกติ"
+ },
+ "_levels": {
+  "5": "Urgent: review before the next round meeting; consider referral to the student-support team, to be confirmed by staff.",
+  "4": "High: confirm at the round meeting and agree who follows up.",
+  "3": "Moderate: track closely in the next round.",
+  "2": "Watch: note and observe.",
+  "1": "Normal: no action indicated."
+ },
+ "_levels_th": {
+  "5": "เร่งด่วน: ทบทวนก่อนการประชุมรอบถัดไป พิจารณาส่งต่อทีมดูแลช่วยเหลือนักเรียน โดยให้ครูยืนยัน",
+  "4": "สูง: ยืนยันในการประชุมรอบ และตกลงผู้รับผิดชอบติดตาม",
+  "3": "ปานกลาง: ติดตามใกล้ชิดในรอบถัดไป",
+  "2": "เฝ้าดู: บันทึกและสังเกต",
+  "1": "ปกติ: ยังไม่ต้องดำเนินการ"
+ },
+ "_intensity_rule": "Level-dependent intensity (JEDM revision, Dec 2026): at levels 1-2 the module shows only the classroom-level 'action_light' of each factor (no guardian meeting, home visit, urgent contact or referral); at levels 3-5 it shows the standard 'action'. Introduced because the expert panel judged some level-2 template actions too strong."
+}

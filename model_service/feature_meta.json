@@ -1,0 +1,158 @@
+{
+ "_comment": "Factor set scored by the deployed model. One EBM per monitoring round (ebm_round{1..4}.json, exported by train_ebm.py); an alternative unit-weight rule per round (rule_round{1..4}.json) is selected with EWAS_SCORER=rule. Units are those produced by the school's records; see 'definition'. Demographic context is never a scored input.",
+ "features": [
+  [
+   "att_rate",
+   "A",
+   "อัตราการมาเรียน (%)",
+   false
+  ],
+  [
+   "absences",
+   "A",
+   "จำนวนวันขาด",
+   true
+  ],
+  [
+   "consec_absence",
+   "A",
+   "ขาดต่อเนื่องสูงสุด (วัน)",
+   true
+  ],
+  [
+   "days_late",
+   "A",
+   "จำนวนวันมาสาย",
+   true
+  ],
+  [
+   "behavior_score",
+   "B",
+   "คะแนนความประพฤติ",
+   false
+  ],
+  [
+   "conduct_incidents",
+   "B",
+   "เหตุพฤติกรรม (ครั้ง)",
+   true
+  ],
+  [
+   "score_avg",
+   "C",
+   "คะแนนเฉลี่ยวิชาการ (% ของคะแนนที่เก็บถึงรอบ)",
+   false
+  ],
+  [
+   "failing_subjects",
+   "C",
+   "วิชาที่เสี่ยงไม่ผ่าน",
+   true
+  ]
+ ],
+ "definition": {
+  "att_rate": "100 x (days present + days late) / school days recorded from day 1 to the round's reference day",
+  "absences": "days coded absent from day 1 to the reference day",
+  "consec_absence": "longest run of consecutive absent days from day 1 to the reference day",
+  "days_late": "days coded late from day 1 to the reference day",
+  "behavior_score": "the school's running conduct score at the reference day (baseline 100; merits add, demerits subtract)",
+  "conduct_incidents": "negative conduct records accumulated from day 1 to the reference day",
+  "score_avg": "mean over the four core subjects of accumulated course points, as a percentage of the points available by the reference day",
+  "failing_subjects": "number of core subjects whose accumulated points are below 50% of the points available by the reference day"
+ },
+ "range": {
+  "att_rate": [
+   0,
+   100
+  ],
+  "absences": [
+   0,
+   100
+  ],
+  "consec_absence": [
+   0,
+   100
+  ],
+  "days_late": [
+   0,
+   100
+  ],
+  "behavior_score": [
+   -100,
+   200
+  ],
+  "conduct_incidents": [
+   0,
+   50
+  ],
+  "score_avg": [
+   0,
+   100
+  ],
+  "failing_subjects": [
+   0,
+   4
+  ]
+ },
+ "en": {
+  "att_rate": "Attendance rate",
+  "absences": "Days absent",
+  "consec_absence": "Longest consecutive absence",
+  "days_late": "Days late",
+  "behavior_score": "Conduct score",
+  "conduct_incidents": "Conduct incidents",
+  "score_avg": "Average academic score",
+  "failing_subjects": "Subjects at risk of failing"
+ },
+ "thai": {
+  "att_rate": "อัตราการมาเรียน",
+  "absences": "จำนวนวันขาด",
+  "consec_absence": "ขาดต่อเนื่องสูงสุด (วัน)",
+  "days_late": "จำนวนวันมาสาย",
+  "behavior_score": "คะแนนความประพฤติ",
+  "conduct_incidents": "เหตุพฤติกรรม (ครั้ง)",
+  "score_avg": "คะแนนเฉลี่ยวิชาการ",
+  "failing_subjects": "วิชาที่เสี่ยงไม่ผ่าน"
+ },
+ "domain": {
+  "att_rate": "A",
+  "absences": "A",
+  "consec_absence": "A",
+  "days_late": "A",
+  "behavior_score": "B",
+  "conduct_incidents": "B",
+  "score_avg": "C",
+  "failing_subjects": "C"
+ },
+ "domain_th": {
+  "A": "การมาเรียน (Attendance)",
+  "B": "พฤติกรรม (Behavior)",
+  "C": "การเรียน (Course)",
+  "D": "ภูมิหลัง (Demographics; not scored)"
+ },
+ "worse": {
+  "att_rate": false,
+  "absences": true,
+  "consec_absence": true,
+  "days_late": true,
+  "behavior_score": false,
+  "conduct_incidents": true,
+  "score_avg": false,
+  "failing_subjects": true
+ },
+ "model_files": {
+  "1": "ebm_round1.json",
+  "2": "ebm_round2.json",
+  "3": "ebm_round3.json",
+  "4": "ebm_round4.json"
+ },
+ "high_threshold": 4,
+ "level_rule": "continuous priority score clipped to [1, 5] and rounded to the nearest level",
+ "probability_rule": "P(level >= 4) by logistic (Platt) scaling of the score, fitted on out-of-fold scores",
+ "rule_files": {
+  "1": "rule_round1.json",
+  "2": "rule_round2.json",
+  "3": "rule_round3.json",
+  "4": "rule_round4.json"
+ }
+}
