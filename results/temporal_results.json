@@ -1,0 +1,337 @@
+{
+  "by_round": {
+    "1": {
+      "2566_plain": {
+        "n_train": 125,
+        "n_test": 38,
+        "EBM_QWK": 0.122,
+        "EBM_AUROC": 0.539,
+        "Linear_QWK": 0.035,
+        "Linear_AUROC": 0.436,
+        "Rule_QWK": 0.222,
+        "Rule_AUROC": 0.527
+      },
+      "2566_strict": {
+        "n_train": 95,
+        "n_test": 38,
+        "EBM_QWK": 0.174,
+        "EBM_AUROC": 0.491,
+        "Linear_QWK": 0.184,
+        "Linear_AUROC": 0.406,
+        "Rule_QWK": 0.195,
+        "Rule_AUROC": 0.527
+      },
+      "2567_plain": {
+        "n_train": 163,
+        "n_test": 40,
+        "EBM_QWK": 0.482,
+        "EBM_AUROC": 0.69,
+        "Linear_QWK": 0.396,
+        "Linear_AUROC": 0.77,
+        "Rule_QWK": 0.376,
+        "Rule_AUROC": 0.663
+      },
+      "2567_strict": {
+        "n_train": 139,
+        "n_test": 40,
+        "EBM_QWK": 0.475,
+        "EBM_AUROC": 0.69,
+        "Linear_QWK": 0.364,
+        "Linear_AUROC": 0.79,
+        "Rule_QWK": 0.349,
+        "Rule_AUROC": 0.657
+      }
+    },
+    "2": {
+      "2566_plain": {
+        "n_train": 125,
+        "n_test": 38,
+        "EBM_QWK": 0.297,
+        "EBM_AUROC": 0.54,
+        "Linear_QWK": 0.383,
+        "Linear_AUROC": 0.605,
+        "Rule_QWK": 0.421,
+        "Rule_AUROC": 0.793
+      },
+      "2566_strict": {
+        "n_train": 95,
+        "n_test": 38,
+        "EBM_QWK": 0.431,
+        "EBM_AUROC": 0.69,
+        "Linear_QWK": 0.351,
+        "Linear_AUROC": 0.586,
+        "Rule_QWK": 0.421,
+        "Rule_AUROC": 0.797
+      },
+      "2567_plain": {
+        "n_train": 163,
+        "n_test": 40,
+        "EBM_QWK": 0.393,
+        "EBM_AUROC": 0.706,
+        "Linear_QWK": 0.484,
+        "Linear_AUROC": 0.779,
+        "Rule_QWK": 0.521,
+        "Rule_AUROC": 0.838
+      },
+      "2567_strict": {
+        "n_train": 139,
+        "n_test": 40,
+        "EBM_QWK": 0.357,
+        "EBM_AUROC": 0.667,
+        "Linear_QWK": 0.558,
+        "Linear_AUROC": 0.765,
+        "Rule_QWK": 0.573,
+        "Rule_AUROC": 0.853
+      }
+    },
+    "3": {
+      "2566_plain": {
+        "n_train": 125,
+        "n_test": 38,
+        "EBM_QWK": 0.255,
+        "EBM_AUROC": 0.558,
+        "Linear_QWK": 0.019,
+        "Linear_AUROC": 0.539,
+        "Rule_QWK": 0.171,
+        "Rule_AUROC": 0.473
+      },
+      "2566_strict": {
+        "n_train": 95,
+        "n_test": 38,
+        "EBM_QWK": 0.073,
+        "EBM_AUROC": 0.533,
+        "Linear_QWK": 0.04,
+        "Linear_AUROC": 0.527,
+        "Rule_QWK": 0.171,
+        "Rule_AUROC": 0.473
+      },
+      "2567_plain": {
+        "n_train": 163,
+        "n_test": 40,
+        "EBM_QWK": 0.353,
+        "EBM_AUROC": 0.627,
+        "Linear_QWK": 0.28,
+        "Linear_AUROC": 0.475,
+        "Rule_QWK": 0.41,
+        "Rule_AUROC": 0.632
+      },
+      "2567_strict": {
+        "n_train": 139,
+        "n_test": 40,
+        "EBM_QWK": 0.324,
+        "EBM_AUROC": 0.686,
+        "Linear_QWK": 0.38,
+        "Linear_AUROC": 0.485,
+        "Rule_QWK": 0.41,
+        "Rule_AUROC": 0.632
+      }
+    },
+    "4": {
+      "2566_plain": {
+        "n_train": 125,
+        "n_test": 38,
+        "EBM_QWK": 0.227,
+        "EBM_AUROC": 0.621,
+        "Linear_QWK": 0.416,
+        "Linear_AUROC": 0.711,
+        "Rule_QWK": 0.44,
+        "Rule_AUROC": 0.668
+      },
+      "2566_strict": {
+        "n_train": 95,
+        "n_test": 38,
+        "EBM_QWK": 0.289,
+        "EBM_AUROC": 0.714,
+        "Linear_QWK": 0.416,
+        "Linear_AUROC": 0.704,
+        "Rule_QWK": 0.428,
+        "Rule_AUROC": 0.671
+      },
+      "2567_plain": {
+        "n_train": 163,
+        "n_test": 40,
+        "EBM_QWK": 0.032,
+        "EBM_AUROC": 0.562,
+        "Linear_QWK": 0.137,
+        "Linear_AUROC": 0.512,
+        "Rule_QWK": 0.306,
+        "Rule_AUROC": 0.711
+      },
+      "2567_strict": {
+        "n_train": 139,
+        "n_test": 40,
+        "EBM_QWK": 0.086,
+        "EBM_AUROC": 0.542,
+        "Linear_QWK": 0.103,
+        "Linear_AUROC": 0.509,
+        "Rule_QWK": 0.371,
+        "Rule_AUROC": 0.714
+      }
+    }
+  },
+  "pooled": {
+    "2566_plain_EBM": {
+      "QWK": 0.232,
+      "QWK_boot95": [
+        0.049,
+        0.384
+      ],
+      "n_test_rows": 152,
+      "AUROC": 0.539
+    },
+    "2566_plain_Linear": {
+      "QWK": 0.229,
+      "QWK_boot95": [
+        0.057,
+        0.36
+      ],
+      "n_test_rows": 152,
+      "AUROC": 0.591
+    },
+    "2566_plain_Rule": {
+      "QWK": 0.316,
+      "QWK_boot95": [
+        0.14,
+        0.444
+      ],
+      "n_test_rows": 152,
+      "AUROC": 0.649
+    },
+    "2566_strict_EBM": {
+      "QWK": 0.277,
+      "QWK_boot95": [
+        0.113,
+        0.414
+      ],
+      "n_test_rows": 152,
+      "AUROC": 0.62
+    },
+    "2566_strict_Linear": {
+      "QWK": 0.262,
+      "QWK_boot95": [
+        0.1,
+        0.402
+      ],
+      "n_test_rows": 152,
+      "AUROC": 0.582
+    },
+    "2566_strict_Rule": {
+      "QWK": 0.31,
+      "QWK_boot95": [
+        0.138,
+        0.439
+      ],
+      "n_test_rows": 152,
+      "AUROC": 0.649
+    },
+    "2567_plain_EBM": {
+      "QWK": 0.299,
+      "QWK_boot95": [
+        0.1,
+        0.451
+      ],
+      "n_test_rows": 160,
+      "AUROC": 0.656
+    },
+    "2567_plain_Linear": {
+      "QWK": 0.326,
+      "QWK_boot95": [
+        0.14,
+        0.46
+      ],
+      "n_test_rows": 160,
+      "AUROC": 0.63
+    },
+    "2567_plain_Rule": {
+      "QWK": 0.408,
+      "QWK_boot95": [
+        0.196,
+        0.56
+      ],
+      "n_test_rows": 160,
+      "AUROC": 0.699
+    },
+    "2567_strict_EBM": {
+      "QWK": 0.308,
+      "QWK_boot95": [
+        0.117,
+        0.458
+      ],
+      "n_test_rows": 160,
+      "AUROC": 0.664
+    },
+    "2567_strict_Linear": {
+      "QWK": 0.35,
+      "QWK_boot95": [
+        0.197,
+        0.459
+      ],
+      "n_test_rows": 160,
+      "AUROC": 0.63
+    },
+    "2567_strict_Rule": {
+      "QWK": 0.433,
+      "QWK_boot95": [
+        0.232,
+        0.579
+      ],
+      "n_test_rows": 160,
+      "AUROC": 0.701
+    },
+    "allyears_plain_EBM": {
+      "QWK": 0.268,
+      "QWK_boot95": [
+        0.127,
+        0.377
+      ],
+      "n_test_rows": 312,
+      "AUROC": 0.599
+    },
+    "allyears_plain_Linear": {
+      "QWK": 0.277,
+      "QWK_boot95": [
+        0.161,
+        0.381
+      ],
+      "n_test_rows": 312,
+      "AUROC": 0.613
+    },
+    "allyears_plain_Rule": {
+      "QWK": 0.361,
+      "QWK_boot95": [
+        0.222,
+        0.469
+      ],
+      "n_test_rows": 312,
+      "AUROC": 0.679
+    },
+    "allyears_strict_EBM": {
+      "QWK": 0.294,
+      "QWK_boot95": [
+        0.163,
+        0.405
+      ],
+      "n_test_rows": 312,
+      "AUROC": 0.643
+    },
+    "allyears_strict_Linear": {
+      "QWK": 0.306,
+      "QWK_boot95": [
+        0.196,
+        0.406
+      ],
+      "n_test_rows": 312,
+      "AUROC": 0.61
+    },
+    "allyears_strict_Rule": {
+      "QWK": 0.37,
+      "QWK_boot95": [
+        0.234,
+        0.478
+      ],
+      "n_test_rows": 312,
+      "AUROC": 0.68
+    }
+  },
+  "note": "train on academic years before the test year; strict = students present in the test year removed from training"
+}

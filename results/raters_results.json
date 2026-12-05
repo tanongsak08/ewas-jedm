@@ -1,0 +1,223 @@
+{
+  "rounds": {
+    "1": {
+      "kappa_model": 0.363,
+      "kappa_model_boot95": [
+        0.264,
+        0.451
+      ],
+      "kappa_rater_LOO": 0.652,
+      "kappa_rater_LOO_boot95": [
+        0.588,
+        0.705
+      ],
+      "rater_minus_model": 0.289,
+      "rater_minus_model_boot95": [
+        0.177,
+        0.396
+      ],
+      "per_rater_LOO": [
+        0.626,
+        0.616,
+        0.671,
+        0.69,
+        0.658
+      ],
+      "per_rater_mean_level": [
+        2.73,
+        2.8,
+        2.86,
+        2.9,
+        2.75
+      ],
+      "consensus_mean_level": 2.81,
+      "model_mean_level": 2.8,
+      "pairwise_kappa_mean": 0.528,
+      "pairwise_kappa_range": [
+        0.471,
+        0.588
+      ],
+      "spread_dist": {
+        "range_0": 20,
+        "range_1": 66,
+        "range_2": 71,
+        "range_3": 37,
+        "range_4": 9
+      },
+      "all_five_identical": 0.099,
+      "spread_le_1": 0.424,
+      "n_cases": 203
+    },
+    "2": {
+      "kappa_model": 0.425,
+      "kappa_model_boot95": [
+        0.315,
+        0.524
+      ],
+      "kappa_rater_LOO": 0.727,
+      "kappa_rater_LOO_boot95": [
+        0.669,
+        0.775
+      ],
+      "rater_minus_model": 0.303,
+      "rater_minus_model_boot95": [
+        0.195,
+        0.412
+      ],
+      "per_rater_LOO": [
+        0.73,
+        0.671,
+        0.769,
+        0.725,
+        0.743
+      ],
+      "per_rater_mean_level": [
+        2.74,
+        2.64,
+        2.72,
+        2.76,
+        2.68
+      ],
+      "consensus_mean_level": 2.71,
+      "model_mean_level": 2.78,
+      "pairwise_kappa_mean": 0.611,
+      "pairwise_kappa_range": [
+        0.557,
+        0.695
+      ],
+      "spread_dist": {
+        "range_0": 26,
+        "range_1": 72,
+        "range_2": 69,
+        "range_3": 29,
+        "range_4": 7
+      },
+      "all_five_identical": 0.128,
+      "spread_le_1": 0.483,
+      "n_cases": 203
+    },
+    "3": {
+      "kappa_model": 0.4,
+      "kappa_model_boot95": [
+        0.284,
+        0.499
+      ],
+      "kappa_rater_LOO": 0.581,
+      "kappa_rater_LOO_boot95": [
+        0.504,
+        0.642
+      ],
+      "rater_minus_model": 0.182,
+      "rater_minus_model_boot95": [
+        0.067,
+        0.305
+      ],
+      "per_rater_LOO": [
+        0.6,
+        0.585,
+        0.558,
+        0.6,
+        0.564
+      ],
+      "per_rater_mean_level": [
+        2.74,
+        2.81,
+        2.63,
+        2.71,
+        2.74
+      ],
+      "consensus_mean_level": 2.72,
+      "model_mean_level": 2.74,
+      "pairwise_kappa_mean": 0.44,
+      "pairwise_kappa_range": [
+        0.401,
+        0.479
+      ],
+      "spread_dist": {
+        "range_0": 9,
+        "range_1": 62,
+        "range_2": 82,
+        "range_3": 36,
+        "range_4": 14
+      },
+      "all_five_identical": 0.044,
+      "spread_le_1": 0.35,
+      "n_cases": 203
+    },
+    "4": {
+      "kappa_model": 0.255,
+      "kappa_model_boot95": [
+        0.146,
+        0.351
+      ],
+      "kappa_rater_LOO": 0.717,
+      "kappa_rater_LOO_boot95": [
+        0.658,
+        0.765
+      ],
+      "rater_minus_model": 0.461,
+      "rater_minus_model_boot95": [
+        0.345,
+        0.579
+      ],
+      "per_rater_LOO": [
+        0.758,
+        0.677,
+        0.717,
+        0.663,
+        0.768
+      ],
+      "per_rater_mean_level": [
+        2.83,
+        2.78,
+        2.76,
+        2.81,
+        2.81
+      ],
+      "consensus_mean_level": 2.78,
+      "model_mean_level": 2.77,
+      "pairwise_kappa_mean": 0.586,
+      "pairwise_kappa_range": [
+        0.498,
+        0.689
+      ],
+      "spread_dist": {
+        "range_0": 26,
+        "range_1": 74,
+        "range_2": 64,
+        "range_3": 32,
+        "range_4": 7
+      },
+      "all_five_identical": 0.128,
+      "spread_le_1": 0.493,
+      "n_cases": 203
+    }
+  },
+  "pooled": {
+    "kappa_model": 0.366,
+    "kappa_rater_LOO": 0.673,
+    "rater_minus_model": 0.307,
+    "rater_minus_model_boot95": [
+      0.247,
+      0.369
+    ],
+    "per_rater_LOO": [
+      0.682,
+      0.639,
+      0.685,
+      0.672,
+      0.688
+    ],
+    "all_five_identical": 0.1,
+    "spread_le_1": 0.437,
+    "spread_dist": {
+      "range_0": 81,
+      "range_1": 274,
+      "range_2": 286,
+      "range_3": 134,
+      "range_4": 37
+    },
+    "n_case_rounds": 812
+  },
+  "note": "LOO: each rater against the median of the other four (an x.5 median is rounded up, as in the R3 panel reference). Bootstrap: 2,000 resamples of students; each resample carries all of a student's rows for both the model (out-of-fold, 3 repeats) and the raters, so the difference is paired."
+}

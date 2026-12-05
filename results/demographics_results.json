@@ -1,0 +1,507 @@
+{
+  "increment": {
+    "1": {
+      "R2_factors": 0.231,
+      "R2_factors_plus_demographics": 0.234,
+      "delta_R2": 0.003,
+      "partial_F": 0.16,
+      "p": 0.957
+    },
+    "2": {
+      "R2_factors": 0.301,
+      "R2_factors_plus_demographics": 0.316,
+      "delta_R2": 0.015,
+      "partial_F": 1.02,
+      "p": 0.396
+    },
+    "3": {
+      "R2_factors": 0.225,
+      "R2_factors_plus_demographics": 0.245,
+      "delta_R2": 0.02,
+      "partial_F": 1.26,
+      "p": 0.288
+    },
+    "4": {
+      "R2_factors": 0.186,
+      "R2_factors_plus_demographics": 0.202,
+      "delta_R2": 0.016,
+      "partial_F": 0.97,
+      "p": 0.426
+    }
+  },
+  "subgroups": {
+    "1": {
+      "Sex=F": {
+        "n_cases": 90,
+        "consensus_mean": 2.64,
+        "model_mean": 2.62,
+        "signed_error": -0.026,
+        "signed_error_boot95": [
+          -0.197,
+          0.138
+        ],
+        "QWK": 0.396,
+        "QWK_boot95": [
+          0.286,
+          0.512
+        ],
+        "consensus_high_rate": 0.222,
+        "model_high_rate": 0.052
+      },
+      "Sex=M": {
+        "n_cases": 113,
+        "consensus_mean": 2.94,
+        "model_mean": 2.94,
+        "signed_error": 0.0,
+        "signed_error_boot95": [
+          -0.176,
+          0.179
+        ],
+        "QWK": 0.297,
+        "QWK_boot95": [
+          0.137,
+          0.438
+        ],
+        "consensus_high_rate": 0.274,
+        "model_high_rate": 0.124
+      },
+      "IncomeTier=above median": {
+        "n_cases": 21,
+        "consensus_mean": 2.95,
+        "model_mean": 2.79,
+        "signed_error": -0.159,
+        "signed_error_boot95": [
+          -0.544,
+          0.214
+        ],
+        "QWK": 0.23,
+        "QWK_boot95": [
+          -0.1,
+          0.519
+        ],
+        "consensus_high_rate": 0.286,
+        "model_high_rate": 0.127
+      },
+      "IncomeTier=at/below median": {
+        "n_cases": 182,
+        "consensus_mean": 2.79,
+        "model_mean": 2.8,
+        "signed_error": 0.005,
+        "signed_error_boot95": [
+          -0.12,
+          0.151
+        ],
+        "QWK": 0.375,
+        "QWK_boot95": [
+          0.27,
+          0.464
+        ],
+        "consensus_high_rate": 0.247,
+        "model_high_rate": 0.088
+      },
+      "GradeBand=Grades 4-6": {
+        "n_cases": 105,
+        "consensus_mean": 2.87,
+        "model_mean": 2.84,
+        "signed_error": -0.022,
+        "signed_error_boot95": [
+          -0.194,
+          0.174
+        ],
+        "QWK": 0.352,
+        "QWK_boot95": [
+          0.225,
+          0.475
+        ],
+        "consensus_high_rate": 0.276,
+        "model_high_rate": 0.102
+      },
+      "GradeBand=Grades 7-9": {
+        "n_cases": 98,
+        "consensus_mean": 2.74,
+        "model_mean": 2.74,
+        "signed_error": 0.0,
+        "signed_error_boot95": [
+          -0.17,
+          0.165
+        ],
+        "QWK": 0.368,
+        "QWK_boot95": [
+          0.207,
+          0.495
+        ],
+        "consensus_high_rate": 0.224,
+        "model_high_rate": 0.082
+      }
+    },
+    "2": {
+      "Sex=F": {
+        "n_cases": 90,
+        "consensus_mean": 2.39,
+        "model_mean": 2.54,
+        "signed_error": 0.148,
+        "signed_error_boot95": [
+          -0.076,
+          0.376
+        ],
+        "QWK": 0.482,
+        "QWK_boot95": [
+          0.307,
+          0.621
+        ],
+        "consensus_high_rate": 0.156,
+        "model_high_rate": 0.078
+      },
+      "Sex=M": {
+        "n_cases": 113,
+        "consensus_mean": 2.97,
+        "model_mean": 2.97,
+        "signed_error": -0.006,
+        "signed_error_boot95": [
+          -0.21,
+          0.193
+        ],
+        "QWK": 0.288,
+        "QWK_boot95": [
+          0.14,
+          0.442
+        ],
+        "consensus_high_rate": 0.327,
+        "model_high_rate": 0.159
+      },
+      "IncomeTier=above median": {
+        "n_cases": 21,
+        "consensus_mean": 2.71,
+        "model_mean": 3.08,
+        "signed_error": 0.365,
+        "signed_error_boot95": [
+          -0.191,
+          0.913
+        ],
+        "QWK": 0.417,
+        "QWK_boot95": [
+          0.044,
+          0.721
+        ],
+        "consensus_high_rate": 0.381,
+        "model_high_rate": 0.238
+      },
+      "IncomeTier=at/below median": {
+        "n_cases": 182,
+        "consensus_mean": 2.71,
+        "model_mean": 2.74,
+        "signed_error": 0.027,
+        "signed_error_boot95": [
+          -0.14,
+          0.178
+        ],
+        "QWK": 0.426,
+        "QWK_boot95": [
+          0.307,
+          0.523
+        ],
+        "consensus_high_rate": 0.236,
+        "model_high_rate": 0.11
+      },
+      "GradeBand=Grades 4-6": {
+        "n_cases": 105,
+        "consensus_mean": 2.75,
+        "model_mean": 2.77,
+        "signed_error": 0.022,
+        "signed_error_boot95": [
+          -0.209,
+          0.235
+        ],
+        "QWK": 0.427,
+        "QWK_boot95": [
+          0.28,
+          0.547
+        ],
+        "consensus_high_rate": 0.257,
+        "model_high_rate": 0.114
+      },
+      "GradeBand=Grades 7-9": {
+        "n_cases": 98,
+        "consensus_mean": 2.67,
+        "model_mean": 2.78,
+        "signed_error": 0.105,
+        "signed_error_boot95": [
+          -0.095,
+          0.313
+        ],
+        "QWK": 0.422,
+        "QWK_boot95": [
+          0.242,
+          0.577
+        ],
+        "consensus_high_rate": 0.245,
+        "model_high_rate": 0.133
+      }
+    },
+    "3": {
+      "Sex=F": {
+        "n_cases": 90,
+        "consensus_mean": 2.52,
+        "model_mean": 2.51,
+        "signed_error": -0.011,
+        "signed_error_boot95": [
+          -0.203,
+          0.177
+        ],
+        "QWK": 0.456,
+        "QWK_boot95": [
+          0.314,
+          0.575
+        ],
+        "consensus_high_rate": 0.211,
+        "model_high_rate": 0.03
+      },
+      "Sex=M": {
+        "n_cases": 113,
+        "consensus_mean": 2.88,
+        "model_mean": 2.92,
+        "signed_error": 0.035,
+        "signed_error_boot95": [
+          -0.127,
+          0.191
+        ],
+        "QWK": 0.277,
+        "QWK_boot95": [
+          0.074,
+          0.425
+        ],
+        "consensus_high_rate": 0.195,
+        "model_high_rate": 0.074
+      },
+      "IncomeTier=above median": {
+        "n_cases": 21,
+        "consensus_mean": 2.67,
+        "model_mean": 2.79,
+        "signed_error": 0.127,
+        "signed_error_boot95": [
+          -0.262,
+          0.536
+        ],
+        "QWK": 0.413,
+        "QWK_boot95": [
+          0.062,
+          0.687
+        ],
+        "consensus_high_rate": 0.238,
+        "model_high_rate": 0.079
+      },
+      "IncomeTier=at/below median": {
+        "n_cases": 182,
+        "consensus_mean": 2.73,
+        "model_mean": 2.73,
+        "signed_error": 0.002,
+        "signed_error_boot95": [
+          -0.124,
+          0.122
+        ],
+        "QWK": 0.398,
+        "QWK_boot95": [
+          0.274,
+          0.5
+        ],
+        "consensus_high_rate": 0.198,
+        "model_high_rate": 0.051
+      },
+      "GradeBand=Grades 4-6": {
+        "n_cases": 105,
+        "consensus_mean": 2.69,
+        "model_mean": 2.75,
+        "signed_error": 0.063,
+        "signed_error_boot95": [
+          -0.097,
+          0.208
+        ],
+        "QWK": 0.369,
+        "QWK_boot95": [
+          0.232,
+          0.49
+        ],
+        "consensus_high_rate": 0.181,
+        "model_high_rate": 0.041
+      },
+      "GradeBand=Grades 7-9": {
+        "n_cases": 98,
+        "consensus_mean": 2.77,
+        "model_mean": 2.73,
+        "signed_error": -0.037,
+        "signed_error_boot95": [
+          -0.227,
+          0.152
+        ],
+        "QWK": 0.424,
+        "QWK_boot95": [
+          0.25,
+          0.554
+        ],
+        "consensus_high_rate": 0.224,
+        "model_high_rate": 0.068
+      }
+    },
+    "4": {
+      "Sex=F": {
+        "n_cases": 90,
+        "consensus_mean": 2.56,
+        "model_mean": 2.59,
+        "signed_error": 0.033,
+        "signed_error_boot95": [
+          -0.176,
+          0.224
+        ],
+        "QWK": 0.269,
+        "QWK_boot95": [
+          0.096,
+          0.405
+        ],
+        "consensus_high_rate": 0.2,
+        "model_high_rate": 0.03
+      },
+      "Sex=M": {
+        "n_cases": 113,
+        "consensus_mean": 2.96,
+        "model_mean": 2.91,
+        "signed_error": -0.056,
+        "signed_error_boot95": [
+          -0.234,
+          0.129
+        ],
+        "QWK": 0.163,
+        "QWK_boot95": [
+          0.041,
+          0.29
+        ],
+        "consensus_high_rate": 0.283,
+        "model_high_rate": 0.044
+      },
+      "IncomeTier=above median": {
+        "n_cases": 21,
+        "consensus_mean": 2.81,
+        "model_mean": 2.78,
+        "signed_error": -0.032,
+        "signed_error_boot95": [
+          -0.546,
+          0.528
+        ],
+        "QWK": 0.258,
+        "QWK_boot95": [
+          -0.173,
+          0.59
+        ],
+        "consensus_high_rate": 0.333,
+        "model_high_rate": 0.127
+      },
+      "IncomeTier=at/below median": {
+        "n_cases": 182,
+        "consensus_mean": 2.78,
+        "model_mean": 2.77,
+        "signed_error": -0.015,
+        "signed_error_boot95": [
+          -0.152,
+          0.119
+        ],
+        "QWK": 0.255,
+        "QWK_boot95": [
+          0.135,
+          0.348
+        ],
+        "consensus_high_rate": 0.236,
+        "model_high_rate": 0.027
+      },
+      "GradeBand=Grades 4-6": {
+        "n_cases": 105,
+        "consensus_mean": 2.66,
+        "model_mean": 2.74,
+        "signed_error": 0.086,
+        "signed_error_boot95": [
+          -0.08,
+          0.264
+        ],
+        "QWK": 0.297,
+        "QWK_boot95": [
+          0.171,
+          0.412
+        ],
+        "consensus_high_rate": 0.219,
+        "model_high_rate": 0.006
+      },
+      "GradeBand=Grades 7-9": {
+        "n_cases": 98,
+        "consensus_mean": 2.92,
+        "model_mean": 2.79,
+        "signed_error": -0.126,
+        "signed_error_boot95": [
+          -0.363,
+          0.105
+        ],
+        "QWK": 0.21,
+        "QWK_boot95": [
+          0.012,
+          0.371
+        ],
+        "consensus_high_rate": 0.276,
+        "model_high_rate": 0.071
+      }
+    }
+  },
+  "note": "Demographics enter only as grouping variables and as regressors in the label analysis; they are not model inputs. Signed error = out-of-fold model rating minus consensus level (negative = model rates lower than the panel). subgroups_pooled: the four rounds pooled (812 case-rounds x 3 repetitions), student-level bootstrap 2,000 resamples.",
+  "subgroups_pooled": {
+    "Sex=F": {
+      "n_cases": 90,
+      "QWK": 0.408,
+      "QWK_boot95": [
+        0.33,
+        0.479
+      ],
+      "signed_error": 0.036
+    },
+    "Sex=M": {
+      "n_cases": 113,
+      "QWK": 0.262,
+      "QWK_boot95": [
+        0.166,
+        0.351
+      ],
+      "signed_error": -0.007
+    },
+    "IncomeTier=above median": {
+      "n_cases": 21,
+      "QWK": 0.337,
+      "QWK_boot95": [
+        0.161,
+        0.473
+      ],
+      "signed_error": 0.075
+    },
+    "IncomeTier=at/below median": {
+      "n_cases": 182,
+      "QWK": 0.37,
+      "QWK_boot95": [
+        0.3,
+        0.433
+      ],
+      "signed_error": 0.005
+    },
+    "GradeBand=Grades 4-6": {
+      "n_cases": 105,
+      "QWK": 0.371,
+      "QWK_boot95": [
+        0.289,
+        0.439
+      ],
+      "signed_error": 0.037
+    },
+    "GradeBand=Grades 7-9": {
+      "n_cases": 98,
+      "QWK": 0.363,
+      "QWK_boot95": [
+        0.263,
+        0.455
+      ],
+      "signed_error": -0.014
+    }
+  }
+}

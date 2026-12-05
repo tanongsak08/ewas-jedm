@@ -1,0 +1,517 @@
+{
+  "rounds": {
+    "1": {
+      "models": {
+        "EBM": {
+          "QWK_mean": 0.362,
+          "QWK_boot95": [
+            0.264,
+            0.451
+          ],
+          "MAE": 0.681,
+          "AdjAcc": 0.898,
+          "AUROC_high": 0.65,
+          "Cindex": 0.7
+        },
+        "OrdLogit": {
+          "QWK_mean": 0.354,
+          "QWK_boot95": [
+            0.259,
+            0.435
+          ],
+          "MAE": 0.688,
+          "AdjAcc": 0.895,
+          "AUROC_high": 0.63,
+          "Cindex": 0.663
+        },
+        "RF": {
+          "QWK_mean": 0.42,
+          "QWK_boot95": [
+            0.328,
+            0.501
+          ],
+          "MAE": 0.709,
+          "AdjAcc": 0.9,
+          "AUROC_high": 0.676,
+          "Cindex": 0.71
+        },
+        "Linear": {
+          "QWK_mean": 0.333,
+          "QWK_boot95": [
+            0.243,
+            0.414
+          ],
+          "MAE": 0.691,
+          "AdjAcc": 0.893,
+          "AUROC_high": 0.644,
+          "Cindex": 0.69
+        },
+        "Rule": {
+          "QWK_mean": 0.393,
+          "QWK_boot95": [
+            0.275,
+            0.489
+          ],
+          "MAE": 0.833,
+          "AdjAcc": 0.819,
+          "AUROC_high": 0.647,
+          "Cindex": 0.677
+        },
+        "Prevalence": {
+          "QWK_mean": 0.0,
+          "QWK_boot95": [
+            0.0,
+            0.0
+          ],
+          "MAE": 0.803,
+          "AdjAcc": 0.842,
+          "AUROC_high": null,
+          "Cindex": null
+        }
+      },
+      "paired_diff": {
+        "EBM_minus_Linear": {
+          "diff": 0.029,
+          "boot95": [
+            -0.024,
+            0.082
+          ],
+          "P_diff_le_0": 0.115
+        },
+        "EBM_minus_Rule": {
+          "diff": -0.031,
+          "boot95": [
+            -0.142,
+            0.088
+          ],
+          "P_diff_le_0": 0.689
+        },
+        "EBM_minus_OrdLogit": {
+          "diff": 0.008,
+          "boot95": [
+            -0.045,
+            0.063
+          ],
+          "P_diff_le_0": 0.336
+        },
+        "EBM_minus_RF": {
+          "diff": -0.058,
+          "boot95": [
+            -0.118,
+            0.004
+          ],
+          "P_diff_le_0": 0.968
+        }
+      },
+      "prevalence_high": 0.251,
+      "modal_level": 3
+    },
+    "2": {
+      "models": {
+        "EBM": {
+          "QWK_mean": 0.425,
+          "QWK_boot95": [
+            0.315,
+            0.524
+          ],
+          "MAE": 0.759,
+          "AdjAcc": 0.877,
+          "AUROC_high": 0.687,
+          "Cindex": 0.696
+        },
+        "OrdLogit": {
+          "QWK_mean": 0.392,
+          "QWK_boot95": [
+            0.27,
+            0.503
+          ],
+          "MAE": 0.791,
+          "AdjAcc": 0.857,
+          "AUROC_high": 0.654,
+          "Cindex": 0.668
+        },
+        "RF": {
+          "QWK_mean": 0.469,
+          "QWK_boot95": [
+            0.352,
+            0.578
+          ],
+          "MAE": 0.764,
+          "AdjAcc": 0.874,
+          "AUROC_high": 0.699,
+          "Cindex": 0.692
+        },
+        "Linear": {
+          "QWK_mean": 0.392,
+          "QWK_boot95": [
+            0.264,
+            0.503
+          ],
+          "MAE": 0.772,
+          "AdjAcc": 0.87,
+          "AUROC_high": 0.691,
+          "Cindex": 0.711
+        },
+        "Rule": {
+          "QWK_mean": 0.48,
+          "QWK_boot95": [
+            0.359,
+            0.588
+          ],
+          "MAE": 0.86,
+          "AdjAcc": 0.8,
+          "AUROC_high": 0.714,
+          "Cindex": 0.717
+        },
+        "Prevalence": {
+          "QWK_mean": -0.08,
+          "QWK_boot95": [
+            -0.151,
+            -0.011
+          ],
+          "MAE": 1.071,
+          "AdjAcc": 0.724,
+          "AUROC_high": null,
+          "Cindex": null
+        }
+      },
+      "paired_diff": {
+        "EBM_minus_Linear": {
+          "diff": 0.033,
+          "boot95": [
+            -0.028,
+            0.099
+          ],
+          "P_diff_le_0": 0.157
+        },
+        "EBM_minus_Rule": {
+          "diff": -0.055,
+          "boot95": [
+            -0.126,
+            0.023
+          ],
+          "P_diff_le_0": 0.926
+        },
+        "EBM_minus_OrdLogit": {
+          "diff": 0.033,
+          "boot95": [
+            -0.03,
+            0.101
+          ],
+          "P_diff_le_0": 0.164
+        },
+        "EBM_minus_RF": {
+          "diff": -0.044,
+          "boot95": [
+            -0.11,
+            0.021
+          ],
+          "P_diff_le_0": 0.909
+        }
+      },
+      "prevalence_high": 0.251,
+      "modal_level": 3
+    },
+    "3": {
+      "models": {
+        "EBM": {
+          "QWK_mean": 0.4,
+          "QWK_boot95": [
+            0.284,
+            0.499
+          ],
+          "MAE": 0.612,
+          "AdjAcc": 0.916,
+          "AUROC_high": 0.713,
+          "Cindex": 0.698
+        },
+        "OrdLogit": {
+          "QWK_mean": 0.336,
+          "QWK_boot95": [
+            0.217,
+            0.448
+          ],
+          "MAE": 0.655,
+          "AdjAcc": 0.897,
+          "AUROC_high": 0.637,
+          "Cindex": 0.651
+        },
+        "RF": {
+          "QWK_mean": 0.345,
+          "QWK_boot95": [
+            0.225,
+            0.453
+          ],
+          "MAE": 0.65,
+          "AdjAcc": 0.888,
+          "AUROC_high": 0.684,
+          "Cindex": 0.68
+        },
+        "Linear": {
+          "QWK_mean": 0.334,
+          "QWK_boot95": [
+            0.209,
+            0.446
+          ],
+          "MAE": 0.654,
+          "AdjAcc": 0.897,
+          "AUROC_high": 0.663,
+          "Cindex": 0.68
+        },
+        "Rule": {
+          "QWK_mean": 0.467,
+          "QWK_boot95": [
+            0.332,
+            0.577
+          ],
+          "MAE": 0.741,
+          "AdjAcc": 0.877,
+          "AUROC_high": 0.723,
+          "Cindex": 0.703
+        },
+        "Prevalence": {
+          "QWK_mean": 0.0,
+          "QWK_boot95": [
+            0.0,
+            0.0
+          ],
+          "MAE": 0.759,
+          "AdjAcc": 0.842,
+          "AUROC_high": null,
+          "Cindex": null
+        }
+      },
+      "paired_diff": {
+        "EBM_minus_Linear": {
+          "diff": 0.066,
+          "boot95": [
+            -0.041,
+            0.175
+          ],
+          "P_diff_le_0": 0.117
+        },
+        "EBM_minus_Rule": {
+          "diff": -0.067,
+          "boot95": [
+            -0.168,
+            0.031
+          ],
+          "P_diff_le_0": 0.911
+        },
+        "EBM_minus_OrdLogit": {
+          "diff": 0.064,
+          "boot95": [
+            -0.038,
+            0.17
+          ],
+          "P_diff_le_0": 0.115
+        },
+        "EBM_minus_RF": {
+          "diff": 0.055,
+          "boot95": [
+            -0.009,
+            0.121
+          ],
+          "P_diff_le_0": 0.05
+        }
+      },
+      "prevalence_high": 0.202,
+      "modal_level": 3
+    },
+    "4": {
+      "models": {
+        "EBM": {
+          "QWK_mean": 0.255,
+          "QWK_boot95": [
+            0.146,
+            0.351
+          ],
+          "MAE": 0.732,
+          "AdjAcc": 0.892,
+          "AUROC_high": 0.665,
+          "Cindex": 0.649
+        },
+        "OrdLogit": {
+          "QWK_mean": 0.269,
+          "QWK_boot95": [
+            0.15,
+            0.378
+          ],
+          "MAE": 0.747,
+          "AdjAcc": 0.903,
+          "AUROC_high": 0.627,
+          "Cindex": 0.626
+        },
+        "RF": {
+          "QWK_mean": 0.262,
+          "QWK_boot95": [
+            0.141,
+            0.373
+          ],
+          "MAE": 0.729,
+          "AdjAcc": 0.86,
+          "AUROC_high": 0.591,
+          "Cindex": 0.62
+        },
+        "Linear": {
+          "QWK_mean": 0.253,
+          "QWK_boot95": [
+            0.137,
+            0.365
+          ],
+          "MAE": 0.747,
+          "AdjAcc": 0.903,
+          "AUROC_high": 0.669,
+          "Cindex": 0.665
+        },
+        "Rule": {
+          "QWK_mean": 0.339,
+          "QWK_boot95": [
+            0.199,
+            0.461
+          ],
+          "MAE": 0.906,
+          "AdjAcc": 0.808,
+          "AUROC_high": 0.677,
+          "Cindex": 0.671
+        },
+        "Prevalence": {
+          "QWK_mean": 0.0,
+          "QWK_boot95": [
+            0.0,
+            0.0
+          ],
+          "MAE": 0.798,
+          "AdjAcc": 0.837,
+          "AUROC_high": null,
+          "Cindex": null
+        }
+      },
+      "paired_diff": {
+        "EBM_minus_Linear": {
+          "diff": 0.002,
+          "boot95": [
+            -0.067,
+            0.065
+          ],
+          "P_diff_le_0": 0.483
+        },
+        "EBM_minus_Rule": {
+          "diff": -0.084,
+          "boot95": [
+            -0.175,
+            0.007
+          ],
+          "P_diff_le_0": 0.962
+        },
+        "EBM_minus_OrdLogit": {
+          "diff": -0.014,
+          "boot95": [
+            -0.082,
+            0.049
+          ],
+          "P_diff_le_0": 0.658
+        },
+        "EBM_minus_RF": {
+          "diff": -0.007,
+          "boot95": [
+            -0.078,
+            0.068
+          ],
+          "P_diff_le_0": 0.564
+        }
+      },
+      "prevalence_high": 0.246,
+      "modal_level": 3
+    }
+  },
+  "pooled": {
+    "EBM": {
+      "QWK": 0.366,
+      "QWK_boot95": [
+        0.302,
+        0.425
+      ],
+      "AUROC_high": 0.681,
+      "Cindex_all_rows": 0.689
+    },
+    "OrdLogit": {
+      "QWK": 0.343,
+      "QWK_boot95": [
+        0.274,
+        0.404
+      ],
+      "AUROC_high": 0.638,
+      "Cindex_all_rows": 0.654
+    },
+    "RF": {
+      "QWK": 0.386,
+      "QWK_boot95": [
+        0.317,
+        0.449
+      ],
+      "AUROC_high": 0.669,
+      "Cindex_all_rows": 0.681
+    },
+    "Linear": {
+      "QWK": 0.335,
+      "QWK_boot95": [
+        0.266,
+        0.395
+      ],
+      "AUROC_high": 0.669,
+      "Cindex_all_rows": 0.689
+    },
+    "Rule": {
+      "QWK": 0.423,
+      "QWK_boot95": [
+        0.348,
+        0.49
+      ],
+      "AUROC_high": 0.687,
+      "Cindex_all_rows": 0.691
+    },
+    "Prevalence": {
+      "QWK": -0.018,
+      "QWK_boot95": [
+        -0.049,
+        0.014
+      ],
+      "AUROC_high": null,
+      "Cindex_all_rows": null
+    },
+    "EBM_minus_Linear": {
+      "diff": 0.031,
+      "boot95": [
+        -0.01,
+        0.075
+      ],
+      "P_diff_le_0": 0.071
+    },
+    "EBM_minus_Rule": {
+      "diff": -0.057,
+      "boot95": [
+        -0.105,
+        -0.004
+      ],
+      "P_diff_le_0": 0.981
+    },
+    "EBM_minus_OrdLogit": {
+      "diff": 0.023,
+      "boot95": [
+        -0.016,
+        0.062
+      ],
+      "P_diff_le_0": 0.125
+    },
+    "EBM_minus_RF": {
+      "diff": -0.02,
+      "boot95": [
+        -0.058,
+        0.02
+      ],
+      "P_diff_le_0": 0.833
+    }
+  },
+  "note": "Linear = ordinary least squares on the eight factors, regression-then-round; Rule = unit-weight sum of signed standardised factors (signs fixed a priori, no fitted weights) with training-fold quantile cut-points; Prevalence = modal training level. All under the r3 folds (10-fold subject-isolated x 3 repeats, seeds 100-102). Paired differences: student-level bootstrap of the difference in QWK on identical resamples."
+}

@@ -1,0 +1,192 @@
+{
+ "rounds": {
+  "1": {
+   "MAE": 0.767,
+   "adjacent": 0.844,
+   "spearman": 0.451,
+   "flag_level4": {
+    "flagged": 51.7,
+    "sensitivity": 0.379,
+    "specificity": 0.787,
+    "PPV": 0.374
+   },
+   "volume_consensus_L45": 51,
+   "volume_model_L45_mean": 51.7,
+   "alert_by_subgroup": {
+    "Gender=F": {
+     "n": 90,
+     "consensus": 0.22,
+     "model_level": 0.15,
+     "model_mean_p": 0.22
+    },
+    "Gender=M": {
+     "n": 113,
+     "consensus": 0.27,
+     "model_level": 0.34,
+     "model_mean_p": 0.28
+    },
+    "IncomeTier=above median": {
+     "n": 21,
+     "consensus": 0.29,
+     "model_level": 0.24,
+     "model_mean_p": 0.26
+    },
+    "IncomeTier=at/below median": {
+     "n": 182,
+     "consensus": 0.25,
+     "model_level": 0.26,
+     "model_mean_p": 0.25
+    }
+   }
+  },
+  "2": {
+   "MAE": 0.862,
+   "adjacent": 0.801,
+   "spearman": 0.453,
+   "flag_level4": {
+    "flagged": 50.3,
+    "sensitivity": 0.438,
+    "specificity": 0.816,
+    "PPV": 0.444
+   },
+   "volume_consensus_L45": 51,
+   "volume_model_L45_mean": 50.3,
+   "alert_by_subgroup": {
+    "Gender=F": {
+     "n": 90,
+     "consensus": 0.16,
+     "model_level": 0.16,
+     "model_mean_p": 0.21
+    },
+    "Gender=M": {
+     "n": 113,
+     "consensus": 0.33,
+     "model_level": 0.32,
+     "model_mean_p": 0.29
+    },
+    "IncomeTier=above median": {
+     "n": 21,
+     "consensus": 0.38,
+     "model_level": 0.52,
+     "model_mean_p": 0.35
+    },
+    "IncomeTier=at/below median": {
+     "n": 182,
+     "consensus": 0.24,
+     "model_level": 0.22,
+     "model_mean_p": 0.25
+    }
+   }
+  },
+  "3": {
+   "MAE": 0.75,
+   "adjacent": 0.857,
+   "spearman": 0.413,
+   "flag_level4": {
+    "flagged": 44.0,
+    "sensitivity": 0.431,
+    "specificity": 0.837,
+    "PPV": 0.402
+   },
+   "volume_consensus_L45": 41,
+   "volume_model_L45_mean": 44.0,
+   "alert_by_subgroup": {
+    "Gender=F": {
+     "n": 90,
+     "consensus": 0.21,
+     "model_level": 0.14,
+     "model_mean_p": 0.16
+    },
+    "Gender=M": {
+     "n": 113,
+     "consensus": 0.19,
+     "model_level": 0.27,
+     "model_mean_p": 0.23
+    },
+    "IncomeTier=above median": {
+     "n": 21,
+     "consensus": 0.24,
+     "model_level": 0.41,
+     "model_mean_p": 0.23
+    },
+    "IncomeTier=at/below median": {
+     "n": 182,
+     "consensus": 0.2,
+     "model_level": 0.19,
+     "model_mean_p": 0.2
+    }
+   }
+  },
+  "4": {
+   "MAE": 0.834,
+   "adjacent": 0.839,
+   "spearman": 0.344,
+   "flag_level4": {
+    "flagged": 49.3,
+    "sensitivity": 0.387,
+    "specificity": 0.804,
+    "PPV": 0.392
+   },
+   "volume_consensus_L45": 50,
+   "volume_model_L45_mean": 49.3,
+   "alert_by_subgroup": {
+    "Gender=F": {
+     "n": 90,
+     "consensus": 0.2,
+     "model_level": 0.1,
+     "model_mean_p": 0.21
+    },
+    "Gender=M": {
+     "n": 113,
+     "consensus": 0.28,
+     "model_level": 0.36,
+     "model_mean_p": 0.27
+    },
+    "IncomeTier=above median": {
+     "n": 21,
+     "consensus": 0.33,
+     "model_level": 0.32,
+     "model_mean_p": 0.26
+    },
+    "IncomeTier=at/below median": {
+     "n": 182,
+     "consensus": 0.24,
+     "model_level": 0.23,
+     "model_mean_p": 0.24
+    }
+   }
+  }
+ },
+ "subgroup_kappa_pooled": {
+  "Gender=F": [
+   0.477,
+   0.388,
+   0.547
+  ],
+  "Gender=M": [
+   0.314,
+   0.209,
+   0.399
+  ],
+  "IncomeTier=above median": [
+   0.34,
+   0.185,
+   0.49
+  ],
+  "IncomeTier=at/below median": [
+   0.44,
+   0.36,
+   0.508
+  ],
+  "GradeBand=grades 4-6": [
+   0.454,
+   0.36,
+   0.542
+  ],
+  "GradeBand=grades 7-9": [
+   0.403,
+   0.296,
+   0.486
+  ]
+ }
+}

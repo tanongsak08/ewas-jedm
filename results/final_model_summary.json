@@ -1,0 +1,235 @@
+{
+  "ebm_params": {
+    "interactions": 10,
+    "outer_bags": 4,
+    "random_state": 42
+  },
+  "features": [
+    "att_rate",
+    "absences",
+    "consec_absence",
+    "days_late",
+    "behavior_score",
+    "conduct_incidents",
+    "score_avg",
+    "failing_subjects"
+  ],
+  "rounds": {
+    "1": {
+      "n_terms": 18,
+      "n_pairs": 10,
+      "intercept": 2.8078817733990147,
+      "main_importance": {
+        "att_rate": 0.11694070286599537,
+        "absences": 0.017111438168779875,
+        "consec_absence": 0.03823963631002842,
+        "days_late": 0.005359919410178804,
+        "behavior_score": 0.04448203602086146,
+        "conduct_incidents": 0.03329017030454685,
+        "score_avg": 0.2464272624168038,
+        "failing_subjects": 0.019370790722510127
+      },
+      "pair_importance": {
+        "att_rate x conduct_incidents": 0.03126333986662149,
+        "att_rate x score_avg": 0.13252891599156175,
+        "absences x behavior_score": 0.039808909632354235,
+        "absences x conduct_incidents": 0.02356139171889942,
+        "absences x score_avg": 0.05255903536137549,
+        "consec_absence x behavior_score": 0.03266125541202754,
+        "consec_absence x conduct_incidents": 0.03709294721012448,
+        "consec_absence x score_avg": 0.054949042369209666,
+        "behavior_score x score_avg": 0.0970782434174677,
+        "conduct_incidents x score_avg": 0.0486897983362581
+      },
+      "pairs_ranked": [
+        "att_rate x score_avg",
+        "behavior_score x score_avg",
+        "consec_absence x score_avg",
+        "absences x score_avg",
+        "conduct_incidents x score_avg",
+        "absences x behavior_score",
+        "consec_absence x conduct_incidents",
+        "consec_absence x behavior_score",
+        "att_rate x conduct_incidents",
+        "absences x conduct_incidents"
+      ],
+      "platt": {
+        "coef": 1.199879905769434,
+        "intercept": -4.557310874289402
+      },
+      "in_sample_qwk": 0.6289543984627641,
+      "bins_per_feature": {
+        "att_rate": 12,
+        "absences": 10,
+        "consec_absence": 5,
+        "days_late": 4,
+        "behavior_score": 30,
+        "conduct_incidents": 4,
+        "score_avg": 54,
+        "failing_subjects": 5
+      }
+    },
+    "2": {
+      "n_terms": 18,
+      "n_pairs": 10,
+      "intercept": 2.7142857142857144,
+      "main_importance": {
+        "att_rate": 0.212324397036706,
+        "absences": 0.04061593253693695,
+        "consec_absence": 0.04781737509978534,
+        "days_late": 0.016577421879949157,
+        "behavior_score": 0.06683205672980998,
+        "conduct_incidents": 0.09588780105611183,
+        "score_avg": 0.21111794657314717,
+        "failing_subjects": 0.05197140346836235
+      },
+      "pair_importance": {
+        "att_rate x behavior_score": 0.04988643942908628,
+        "att_rate x conduct_incidents": 0.0477205847687075,
+        "att_rate x score_avg": 0.10640597334037177,
+        "absences x behavior_score": 0.0333363349476247,
+        "absences x score_avg": 0.03925847116729045,
+        "consec_absence x behavior_score": 0.030176178206413797,
+        "consec_absence x conduct_incidents": 0.026522826021717096,
+        "consec_absence x score_avg": 0.03547083456972481,
+        "behavior_score x score_avg": 0.08306546729349218,
+        "conduct_incidents x score_avg": 0.04449801051676554
+      },
+      "pairs_ranked": [
+        "att_rate x score_avg",
+        "behavior_score x score_avg",
+        "att_rate x behavior_score",
+        "att_rate x conduct_incidents",
+        "conduct_incidents x score_avg",
+        "absences x score_avg",
+        "consec_absence x score_avg",
+        "absences x behavior_score",
+        "consec_absence x behavior_score",
+        "consec_absence x conduct_incidents"
+      ],
+      "platt": {
+        "coef": 1.1535318190311883,
+        "intercept": -4.3665833286773035
+      },
+      "in_sample_qwk": 0.7196132596685083,
+      "bins_per_feature": {
+        "att_rate": 21,
+        "absences": 18,
+        "consec_absence": 7,
+        "days_late": 5,
+        "behavior_score": 42,
+        "conduct_incidents": 6,
+        "score_avg": 102,
+        "failing_subjects": 5
+      }
+    },
+    "3": {
+      "n_terms": 18,
+      "n_pairs": 10,
+      "intercept": 2.7241379310344827,
+      "main_importance": {
+        "att_rate": 0.12970325481380546,
+        "absences": 0.09291874839518678,
+        "consec_absence": 0.09200996164372748,
+        "days_late": 0.01682737784172036,
+        "behavior_score": 0.08533466396987838,
+        "conduct_incidents": 0.0904853535535775,
+        "score_avg": 0.23413942022752326,
+        "failing_subjects": 0.01751679394272138
+      },
+      "pair_importance": {
+        "att_rate x behavior_score": 0.002680621691342724,
+        "att_rate x conduct_incidents": 0.002196833543819719,
+        "att_rate x score_avg": 0.003764043440268521,
+        "absences x behavior_score": 0.0029329730095647723,
+        "absences x score_avg": 0.005586176495385563,
+        "consec_absence x conduct_incidents": 0.001898502150660126,
+        "consec_absence x score_avg": 0.0032537999268540565,
+        "behavior_score x conduct_incidents": 0.0019300597683089016,
+        "behavior_score x score_avg": 0.005412223314795673,
+        "conduct_incidents x score_avg": 0.005953053993658299
+      },
+      "pairs_ranked": [
+        "conduct_incidents x score_avg",
+        "absences x score_avg",
+        "behavior_score x score_avg",
+        "att_rate x score_avg",
+        "consec_absence x score_avg",
+        "absences x behavior_score",
+        "att_rate x behavior_score",
+        "att_rate x conduct_incidents",
+        "behavior_score x conduct_incidents",
+        "consec_absence x conduct_incidents"
+      ],
+      "platt": {
+        "coef": 1.7103110204904428,
+        "intercept": -6.272270148419284
+      },
+      "in_sample_qwk": 0.5528475503606068,
+      "bins_per_feature": {
+        "att_rate": 28,
+        "absences": 23,
+        "consec_absence": 8,
+        "days_late": 5,
+        "behavior_score": 49,
+        "conduct_incidents": 7,
+        "score_avg": 91,
+        "failing_subjects": 3
+      }
+    },
+    "4": {
+      "n_terms": 18,
+      "n_pairs": 10,
+      "intercept": 2.7832512315270934,
+      "main_importance": {
+        "att_rate": 0.07549543782301565,
+        "absences": 0.030232924154233422,
+        "consec_absence": 0.03955630788381156,
+        "days_late": 0.01309097998442045,
+        "behavior_score": 0.06743668896286682,
+        "conduct_incidents": 0.0347906161186982,
+        "score_avg": 0.21062296216479728,
+        "failing_subjects": 0.011256542659465013
+      },
+      "pair_importance": {
+        "att_rate x behavior_score": 0.0013322894885577877,
+        "att_rate x conduct_incidents": 0.002034943785188429,
+        "att_rate x score_avg": 0.0053483388312656885,
+        "absences x behavior_score": 0.002560902601395979,
+        "absences x conduct_incidents": 0.0017818093325861714,
+        "absences x score_avg": 0.00541796983245717,
+        "consec_absence x behavior_score": 0.0014762968254027837,
+        "consec_absence x score_avg": 0.004616869613968195,
+        "behavior_score x score_avg": 0.004207493205076924,
+        "conduct_incidents x score_avg": 0.0030628788958500077
+      },
+      "pairs_ranked": [
+        "absences x score_avg",
+        "att_rate x score_avg",
+        "consec_absence x score_avg",
+        "behavior_score x score_avg",
+        "conduct_incidents x score_avg",
+        "absences x behavior_score",
+        "att_rate x conduct_incidents",
+        "absences x conduct_incidents",
+        "consec_absence x behavior_score",
+        "att_rate x behavior_score"
+      ],
+      "platt": {
+        "coef": 1.2153613425399037,
+        "intercept": -4.538024212059848
+      },
+      "in_sample_qwk": 0.37391146589259794,
+      "bins_per_feature": {
+        "att_rate": 33,
+        "absences": 27,
+        "consec_absence": 10,
+        "days_late": 8,
+        "behavior_score": 29,
+        "conduct_incidents": 9,
+        "score_avg": 113,
+        "failing_subjects": 3
+      }
+    }
+  }
+}

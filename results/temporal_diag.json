@@ -1,0 +1,110 @@
+{
+  "size_matched": {
+    "1": {
+      "EBM_mean": 0.297,
+      "EBM_sd": 0.102,
+      "Linear_mean": 0.273,
+      "n_train": 163,
+      "n_test": 40
+    },
+    "2": {
+      "EBM_mean": 0.379,
+      "EBM_sd": 0.104,
+      "Linear_mean": 0.375,
+      "n_train": 163,
+      "n_test": 40
+    },
+    "3": {
+      "EBM_mean": 0.398,
+      "EBM_sd": 0.097,
+      "Linear_mean": 0.325,
+      "n_train": 163,
+      "n_test": 40
+    },
+    "4": {
+      "EBM_mean": 0.245,
+      "EBM_sd": 0.126,
+      "Linear_mean": 0.258,
+      "n_train": 163,
+      "n_test": 40
+    }
+  },
+  "by_year": {
+    "2564": {
+      "n": 70,
+      "level_dist": {
+        "1": 11,
+        "2": 18,
+        "3": 28,
+        "4": 10,
+        "5": 3
+      },
+      "mean_level": 2.66,
+      "att_rate": 87.7,
+      "absences": 6.2,
+      "consec_absence": 1.66,
+      "days_late": 0.24,
+      "behavior_score": 107.21,
+      "conduct_incidents": 2.2,
+      "score_avg": 74.44,
+      "failing_subjects": 0.0
+    },
+    "2565": {
+      "n": 55,
+      "level_dist": {
+        "1": 7,
+        "2": 13,
+        "3": 20,
+        "4": 12,
+        "5": 3
+      },
+      "mean_level": 2.84,
+      "att_rate": 92.04,
+      "absences": 3.11,
+      "consec_absence": 0.69,
+      "days_late": 0.29,
+      "behavior_score": 102.98,
+      "conduct_incidents": 2.47,
+      "score_avg": 72.59,
+      "failing_subjects": 0.07
+    },
+    "2566": {
+      "n": 38,
+      "level_dist": {
+        "1": 2,
+        "2": 14,
+        "3": 12,
+        "4": 9,
+        "5": 1
+      },
+      "mean_level": 2.82,
+      "att_rate": 92.66,
+      "absences": 1.84,
+      "consec_absence": 0.58,
+      "days_late": 0.0,
+      "behavior_score": 104.24,
+      "conduct_incidents": 2.26,
+      "score_avg": 70.75,
+      "failing_subjects": 0.03
+    },
+    "2567": {
+      "n": 40,
+      "level_dist": {
+        "1": 4,
+        "2": 10,
+        "3": 14,
+        "4": 10,
+        "5": 2
+      },
+      "mean_level": 2.9,
+      "att_rate": 89.62,
+      "absences": 3.55,
+      "consec_absence": 0.85,
+      "days_late": 0.15,
+      "behavior_score": 106.08,
+      "conduct_incidents": 1.9,
+      "score_avg": 73.76,
+      "failing_subjects": 0.0
+    }
+  }
+}

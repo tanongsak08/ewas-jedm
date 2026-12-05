@@ -1,0 +1,110 @@
+{
+ "rounds": {
+  "1": {
+   "kappa_model_vs_4": 0.409,
+   "kappa_model_vs_4_boot95": [
+    0.299,
+    0.509
+   ],
+   "kappa_model_vs_5": 0.441,
+   "diff_4_minus_5": -0.031,
+   "diff_4_minus_5_boot95": [
+    -0.068,
+    0.007
+   ],
+   "kappa_author_vs_4": 0.626,
+   "kappa_author_vs_4_boot95": [
+    0.531,
+    0.705
+   ],
+   "exact_vs_4": 0.365,
+   "within1_vs_4": 0.833,
+   "consensus_changed_share": 0.192
+  },
+  "2": {
+   "kappa_model_vs_4": 0.478,
+   "kappa_model_vs_4_boot95": [
+    0.368,
+    0.578
+   ],
+   "kappa_model_vs_5": 0.473,
+   "diff_4_minus_5": 0.005,
+   "diff_4_minus_5_boot95": [
+    -0.016,
+    0.031
+   ],
+   "kappa_author_vs_4": 0.73,
+   "kappa_author_vs_4_boot95": [
+    0.645,
+    0.796
+   ],
+   "exact_vs_4": 0.379,
+   "within1_vs_4": 0.79,
+   "consensus_changed_share": 0.113
+  },
+  "3": {
+   "kappa_model_vs_4": 0.406,
+   "kappa_model_vs_4_boot95": [
+    0.282,
+    0.514
+   ],
+   "kappa_model_vs_5": 0.438,
+   "diff_4_minus_5": -0.032,
+   "diff_4_minus_5_boot95": [
+    -0.081,
+    0.019
+   ],
+   "kappa_author_vs_4": 0.6,
+   "kappa_author_vs_4_boot95": [
+    0.488,
+    0.69
+   ],
+   "exact_vs_4": 0.376,
+   "within1_vs_4": 0.846,
+   "consensus_changed_share": 0.197
+  },
+  "4": {
+   "kappa_model_vs_4": 0.366,
+   "kappa_model_vs_4_boot95": [
+    0.231,
+    0.486
+   ],
+   "kappa_model_vs_5": 0.345,
+   "diff_4_minus_5": 0.02,
+   "diff_4_minus_5_boot95": [
+    -0.008,
+    0.047
+   ],
+   "kappa_author_vs_4": 0.758,
+   "kappa_author_vs_4_boot95": [
+    0.682,
+    0.821
+   ],
+   "exact_vs_4": 0.369,
+   "within1_vs_4": 0.831,
+   "consensus_changed_share": 0.123
+  }
+ },
+ "pooled": {
+  "kappa_model_vs_4": 0.42,
+  "kappa_model_vs_4_boot95": [
+   0.352,
+   0.482
+  ],
+  "kappa_model_vs_5": 0.428,
+  "diff_4_minus_5": -0.009,
+  "diff_4_minus_5_boot95": [
+   -0.025,
+   0.008
+  ],
+  "kappa_author_vs_4": 0.682,
+  "kappa_author_vs_4_boot95": [
+   0.632,
+   0.725
+  ],
+  "exact_vs_4": 0.372,
+  "within1_vs_4": 0.825,
+  "consensus_changed_share": 0.156
+ },
+ "note": "E1 = director (author). Four-rater median of E2-E5, x.5 rounded up. Models not refitted. Bootstrap over students, seed 7, B=2000."
+}
