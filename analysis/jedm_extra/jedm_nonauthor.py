@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""JEDM sensitivity analysis (reviewer point R4.2.2): one rater (E1, the director) is also an author.
+"""JEDM sensitivity analysis (reviewer point R4.2.2): one rater (E1) is also an author.
 Agreement of the implemented model (EBM + training-quantile decoding, the stacked out-of-fold predictions of
 jedm_implemented.py) with a consensus formed WITHOUT that rater: the median of E2-E5, a half-level median
 rounded up (the same rule as the leave-one-out reference). Models are not refitted: they were trained on the
@@ -48,5 +48,5 @@ for r in (1, 2, 3, 4):
     Ps.append(P); Y5s.append(Y5); Y4s.append(Y4); Gs.append(G); Ds.append(d)
 res['pooled'] = block(np.concatenate(Ps), np.concatenate(Y5s), np.concatenate(Y4s), np.concatenate(Gs), pd.concat(Ds).reset_index(drop=True))
 print('pooled', res['pooled'], flush=True)
-res['note'] = 'E1 = director (author). Four-rater median of E2-E5, x.5 rounded up. Models not refitted. Bootstrap over students, seed 7, B=2000.'
+res['note'] = 'E1 is an author. Four-rater median of E2-E5, x.5 rounded up. Models not refitted. Bootstrap over students, seed 7, B=2000.'
 json.dump(res, open(os.path.join(MYDIR, 'jedm_nonauthor_results.json'), 'w'), indent=1)
