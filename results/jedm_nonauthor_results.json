@@ -106,5 +106,5 @@
   "within1_vs_4": 0.825,
   "consensus_changed_share": 0.156
  },
- "note": "E1 = director (author). Four-rater median of E2-E5, x.5 rounded up. Models not refitted. Bootstrap over students, seed 7, B=2000."
+ "note": "E1 is an author. Four-rater median of E2-E5, x.5 rounded up. Models not refitted. Bootstrap over students, seed 7, B=2000."
 }

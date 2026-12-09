@@ -1,0 +1,670 @@
+{
+ "note": "Pooled over four rounds and three repetitions of subject-isolated 10-fold CV (stacked out-of-fold predictions); 95% intervals from 2000 bootstrap resamples of students (seed 7); paired intervals use the same resamples.",
+ "matched_decoding": {
+  "EBM_q": {
+   "QWK": 0.428,
+   "QWK_ci": [
+    0.355,
+    0.492
+   ],
+   "MAE": 0.803,
+   "exact": 0.399,
+   "within1": 0.835
+  },
+  "EBM_rc": {
+   "QWK": 0.366,
+   "QWK_ci": [
+    0.302,
+    0.425
+   ],
+   "MAE": 0.696,
+   "exact": 0.42,
+   "within1": 0.896,
+   "minus_EBM_q": -0.062,
+   "minus_EBM_q_ci": [
+    -0.097,
+    -0.025
+   ]
+  },
+  "Rule_q": {
+   "QWK": 0.423,
+   "QWK_ci": [
+    0.348,
+    0.49
+   ],
+   "MAE": 0.835,
+   "exact": 0.374,
+   "within1": 0.826,
+   "minus_EBM_q": -0.005,
+   "minus_EBM_q_ci": [
+    -0.049,
+    0.035
+   ]
+  },
+  "Linear_q": {
+   "QWK": 0.417,
+   "QWK_ci": [
+    0.347,
+    0.479
+   ],
+   "MAE": 0.83,
+   "exact": 0.378,
+   "within1": 0.834,
+   "minus_EBM_q": -0.011,
+   "minus_EBM_q_ci": [
+    -0.047,
+    0.025
+   ]
+  },
+  "Linear_rc": {
+   "QWK": 0.335,
+   "QWK_ci": [
+    0.266,
+    0.395
+   ],
+   "MAE": 0.716,
+   "exact": 0.41,
+   "within1": 0.891,
+   "minus_EBM_q": -0.094,
+   "minus_EBM_q_ci": [
+    -0.133,
+    -0.053
+   ]
+  },
+  "RF_q": {
+   "QWK": 0.427,
+   "QWK_ci": [
+    0.356,
+    0.49
+   ],
+   "MAE": 0.784,
+   "exact": 0.397,
+   "within1": 0.843,
+   "minus_EBM_q": -0.001,
+   "minus_EBM_q_ci": [
+    -0.036,
+    0.034
+   ]
+  },
+  "RF_rc": {
+   "QWK": 0.386,
+   "QWK_ci": [
+    0.317,
+    0.449
+   ],
+   "MAE": 0.713,
+   "exact": 0.419,
+   "within1": 0.881,
+   "minus_EBM_q": -0.043,
+   "minus_EBM_q_ci": [
+    -0.08,
+    -0.003
+   ]
+  },
+  "OrdLogit_q": {
+   "QWK": 0.416,
+   "QWK_ci": [
+    0.345,
+    0.48
+   ],
+   "MAE": 0.829,
+   "exact": 0.381,
+   "within1": 0.833,
+   "minus_EBM_q": -0.012,
+   "minus_EBM_q_ci": [
+    -0.047,
+    0.025
+   ]
+  },
+  "OrdLogit_native": {
+   "QWK": 0.343,
+   "QWK_ci": [
+    0.274,
+    0.404
+   ],
+   "MAE": 0.72,
+   "exact": 0.408,
+   "within1": 0.888,
+   "minus_EBM_q": -0.085,
+   "minus_EBM_q_ci": [
+    -0.123,
+    -0.045
+   ]
+  }
+ },
+ "check_published": {
+  "EBM_rc": 0.366,
+  "EBM_q": 0.428,
+  "Rule_q": 0.423,
+  "Linear_rc": 0.335,
+  "RF_rc": 0.386,
+  "OrdLogit_native": 0.343
+ },
+ "EBM_q_per_repetition": [
+  0.42,
+  0.43,
+  0.435
+ ],
+ "EBM_q_pooled": {
+  "MAE": 0.803,
+  "within1": 0.835,
+  "spearman": 0.421
+ },
+ "severe_errors": {
+  "EBM_q": {
+   "under_L45_rated_L12": 0.249,
+   "under_ci": [
+    0.19,
+    0.308
+   ],
+   "over_L12_rated_L45": 0.123,
+   "over_ci": [
+    0.085,
+    0.17
+   ],
+   "n_consensus_L45": 193,
+   "n_consensus_L12": 332
+  },
+  "EBM_rc": {
+   "under_L45_rated_L12": 0.15,
+   "under_ci": [
+    0.102,
+    0.203
+   ],
+   "over_L12_rated_L45": 0.023,
+   "over_ci": [
+    0.009,
+    0.041
+   ],
+   "n_consensus_L45": 193,
+   "n_consensus_L12": 332
+  },
+  "Rule_q": {
+   "under_L45_rated_L12": 0.237,
+   "under_ci": [
+    0.164,
+    0.311
+   ],
+   "over_L12_rated_L45": 0.115,
+   "over_ci": [
+    0.073,
+    0.165
+   ],
+   "n_consensus_L45": 193,
+   "n_consensus_L12": 332
+  },
+  "Linear_q": {
+   "under_L45_rated_L12": 0.244,
+   "under_ci": [
+    0.175,
+    0.32
+   ],
+   "over_L12_rated_L45": 0.113,
+   "over_ci": [
+    0.074,
+    0.161
+   ],
+   "n_consensus_L45": 193,
+   "n_consensus_L12": 332
+  },
+  "RF_q": {
+   "under_L45_rated_L12": 0.221,
+   "under_ci": [
+    0.161,
+    0.282
+   ],
+   "over_L12_rated_L45": 0.094,
+   "over_ci": [
+    0.066,
+    0.129
+   ],
+   "n_consensus_L45": 193,
+   "n_consensus_L12": 332
+  },
+  "OrdLogit_q": {
+   "under_L45_rated_L12": 0.252,
+   "under_ci": [
+    0.18,
+    0.332
+   ],
+   "over_L12_rated_L45": 0.114,
+   "over_ci": [
+    0.075,
+    0.162
+   ],
+   "n_consensus_L45": 193,
+   "n_consensus_L12": 332
+  },
+  "EBM_topK": {
+   "hit_rate": 0.392,
+   "ci": [
+    0.336,
+    0.466
+   ]
+  },
+  "Rule_topK": {
+   "hit_rate": 0.434,
+   "ci": [
+    0.356,
+    0.503
+   ]
+  },
+  "Linear_topK": {
+   "hit_rate": 0.39,
+   "ci": [
+    0.328,
+    0.46
+   ]
+  },
+  "RF_topK": {
+   "hit_rate": 0.377,
+   "ci": [
+    0.317,
+    0.442
+   ]
+  },
+  "OrdLogit_topK": {
+   "hit_rate": 0.399,
+   "ci": [
+    0.334,
+    0.465
+   ]
+  }
+ },
+ "four_rater_target": {
+  "EBM_trained4_vs4": {
+   "QWK": 0.414,
+   "ci": [
+    0.347,
+    0.476
+   ]
+  },
+  "EBM_trained5_vs4": {
+   "QWK": 0.42,
+   "ci": [
+    0.352,
+    0.482
+   ]
+  },
+  "Rule_trained4_vs4": {
+   "QWK": 0.427,
+   "ci": [
+    0.353,
+    0.492
+   ]
+  },
+  "EBM_trained4_vs4_minus_published_trained5_vs5": {
+   "diff": -0.014,
+   "ci": [
+    -0.034,
+    0.007
+   ]
+  },
+  "EBM_minus_Rule_on_4rater_target": {
+   "diff": -0.012,
+   "ci": [
+    -0.051,
+    0.03
+   ]
+  },
+  "consensus_changed_share": 0.156
+ },
+ "subgroups": {
+  "sex": {
+   "EBM_q": {
+    "gap_model": 0.186,
+    "gap_model_ci": [
+     0.091,
+     0.272
+    ],
+    "amplification": 0.113,
+    "amplification_ci": [
+     0.033,
+     0.191
+    ],
+    "M": {
+     "sensitivity": 0.459,
+     "sensitivity_ci": [
+      0.35,
+      0.553
+     ],
+     "FPR": 0.273,
+     "FPR_ci": [
+      0.207,
+      0.338
+     ],
+     "signed_error": 0.109,
+     "signed_error_ci": [
+      -0.035,
+      0.242
+     ]
+    },
+    "F": {
+     "sensitivity": 0.319,
+     "sensitivity_ci": [
+      0.178,
+      0.451
+     ],
+     "FPR": 0.092,
+     "FPR_ci": [
+      0.056,
+      0.14
+     ],
+     "signed_error": -0.16,
+     "signed_error_ci": [
+      -0.275,
+      -0.037
+     ]
+    },
+    "gap_consensus": 0.073,
+    "gap_consensus_ci": [
+     0.009,
+     0.14
+    ]
+   },
+   "Rule_q": {
+    "gap_model": 0.221,
+    "gap_model_ci": [
+     0.094,
+     0.344
+    ],
+    "amplification": 0.149,
+    "amplification_ci": [
+     0.038,
+     0.26
+    ],
+    "M": {
+     "sensitivity": 0.522,
+     "sensitivity_ci": [
+      0.38,
+      0.634
+     ],
+     "FPR": 0.278,
+     "FPR_ci": [
+      0.183,
+      0.375
+     ],
+     "signed_error": 0.226,
+     "signed_error_ci": [
+      0.066,
+      0.371
+     ]
+    },
+    "F": {
+     "sensitivity": 0.282,
+     "sensitivity_ci": [
+      0.105,
+      0.452
+     ],
+     "FPR": 0.083,
+     "FPR_ci": [
+      0.031,
+      0.148
+     ],
+     "signed_error": -0.265,
+     "signed_error_ci": [
+      -0.43,
+      -0.103
+     ]
+    },
+    "gap_consensus": 0.073,
+    "gap_consensus_ci": [
+     0.009,
+     0.14
+    ]
+   }
+  },
+  "income": {
+   "EBM_q": {
+    "gap_model": -0.148,
+    "gap_model_ci": [
+     -0.329,
+     0.054
+    ],
+    "amplification": -0.068,
+    "amplification_ci": [
+     -0.247,
+     0.122
+    ],
+    "at/below median": {
+     "sensitivity": 0.391,
+     "sensitivity_ci": [
+      0.298,
+      0.475
+     ],
+     "FPR": 0.176,
+     "FPR_ci": [
+      0.137,
+      0.218
+     ],
+     "signed_error": -0.037,
+     "signed_error_ci": [
+      -0.129,
+      0.059
+     ]
+    },
+    "above median": {
+     "sensitivity": 0.513,
+     "sensitivity_ci": [
+      0.286,
+      0.697
+     ],
+     "FPR": 0.31,
+     "FPR_ci": [
+      0.114,
+      0.509
+     ],
+     "signed_error": 0.218,
+     "signed_error_ci": [
+      -0.219,
+      0.621
+     ]
+    },
+    "gap_consensus": -0.08,
+    "gap_consensus_ci": [
+     -0.171,
+     0.009
+    ]
+   },
+   "Rule_q": {
+    "gap_model": -0.178,
+    "gap_model_ci": [
+     -0.406,
+     0.073
+    ],
+    "amplification": -0.098,
+    "amplification_ci": [
+     -0.317,
+     0.138
+    ],
+    "at/below median": {
+     "sensitivity": 0.417,
+     "sensitivity_ci": [
+      0.298,
+      0.525
+     ],
+     "FPR": 0.171,
+     "FPR_ci": [
+      0.113,
+      0.236
+     ],
+     "signed_error": -0.042,
+     "signed_error_ci": [
+      -0.167,
+      0.082
+     ]
+    },
+    "above median": {
+     "sensitivity": 0.538,
+     "sensitivity_ci": [
+      0.222,
+      0.8
+     ],
+     "FPR": 0.345,
+     "FPR_ci": [
+      0.124,
+      0.572
+     ],
+     "signed_error": 0.44,
+     "signed_error_ci": [
+      -0.017,
+      0.803
+     ]
+    },
+    "gap_consensus": -0.08,
+    "gap_consensus_ci": [
+     -0.171,
+     0.009
+    ]
+   }
+  },
+  "grade_band_signed_error_EBM_q": {
+   "Grades 4-6": {
+    "signed_error": -0.003,
+    "ci": [
+     -0.143,
+     0.13
+    ]
+   },
+   "Grades 7-9": {
+    "signed_error": -0.018,
+    "ci": [
+     -0.153,
+     0.109
+    ]
+   }
+  }
+ },
+ "label_analysis_cluster_robust": {
+  "1": {
+   "R2_factors": 0.231,
+   "R2_plus_demographics": 0.234,
+   "delta_R2": 0.003,
+   "cluster_robust_F": 0.19,
+   "p": 0.941,
+   "df": [
+    4,
+    137
+   ],
+   "n_cases": 203,
+   "n_students": 138
+  },
+  "2": {
+   "R2_factors": 0.301,
+   "R2_plus_demographics": 0.316,
+   "delta_R2": 0.015,
+   "cluster_robust_F": 1.21,
+   "p": 0.308,
+   "df": [
+    4,
+    137
+   ],
+   "n_cases": 203,
+   "n_students": 138
+  },
+  "3": {
+   "R2_factors": 0.225,
+   "R2_plus_demographics": 0.245,
+   "delta_R2": 0.02,
+   "cluster_robust_F": 1.41,
+   "p": 0.235,
+   "df": [
+    4,
+    137
+   ],
+   "n_cases": 203,
+   "n_students": 138
+  },
+  "4": {
+   "R2_factors": 0.186,
+   "R2_plus_demographics": 0.202,
+   "delta_R2": 0.016,
+   "cluster_robust_F": 1.13,
+   "p": 0.343,
+   "df": [
+    4,
+    137
+   ],
+   "n_cases": 203,
+   "n_students": 138
+  }
+ },
+ "temporal_matched": {
+  "plain": {
+   "EBM": {
+    "QWK": 0.272,
+    "ci": [
+     0.118,
+     0.396
+    ]
+   },
+   "Linear": {
+    "QWK": 0.346,
+    "ci": [
+     0.217,
+     0.458
+    ]
+   },
+   "Rule": {
+    "QWK": 0.361,
+    "ci": [
+     0.226,
+     0.475
+    ]
+   },
+   "EBM_minus_Rule": {
+    "diff": -0.09,
+    "ci": [
+     -0.21,
+     0.021
+    ]
+   },
+   "EBM_minus_Linear": {
+    "diff": -0.074,
+    "ci": [
+     -0.174,
+     0.016
+    ]
+   },
+   "n_test_rows": 312
+  },
+  "strict": {
+   "EBM": {
+    "QWK": 0.309,
+    "ci": [
+     0.177,
+     0.419
+    ]
+   },
+   "Linear": {
+    "QWK": 0.318,
+    "ci": [
+     0.186,
+     0.433
+    ]
+   },
+   "Rule": {
+    "QWK": 0.37,
+    "ci": [
+     0.235,
+     0.487
+    ]
+   },
+   "EBM_minus_Rule": {
+    "diff": -0.061,
+    "ci": [
+     -0.158,
+     0.034
+    ]
+   },
+   "EBM_minus_Linear": {
+    "diff": -0.009,
+    "ci": [
+     -0.097,
+     0.076
+    ]
+   },
+   "n_test_rows": 312
+  }
+ }
+}
